@@ -1,7 +1,7 @@
 
 |![](.imgs/robotWithArgo.png)|
 |:-:|
-|ARGO is a customized agent architecture for programming embedded robotic agents using Jason or JaCaMo Framework|
+|[ARGO](https://github.com/chon-group/Argo) is a customized agent architecture for programming embedded robotic agents using [Jason](https://github.com/jason-lang/jason) or [JaCaMo](https://github.com/jacamo-lang/jacamo) Framework.|
 
 ## ARGO Internal Actions 
 |__Action__|__Description__|
@@ -10,9 +10,11 @@
 .argo.limit(___M___)| defines the sensing interval, where ___M___ is a value in milliseconds.
 .argo.percepts(___open___\|___close___)|decides whether or not to perceive the exogenous environment (physical world).
 .argo.act(___A___)| sends to the hardware an action, represented by literal ___A___, to be executed by a microcontroller;|
-## ARGO _Hello World_
+
+## ARGO Examples
 - [Blink Project with Jason](Argo-Hello-World-with-Jason)
 - [Blink Project with JaCaMo](Argo-Hello-World-with-JaCaMo)
+- [Using ARGO playlist on Youtube](https://www.youtube.com/playlist?list=PLttVZGuPECkCaSNYz5grkVsAjFbyerzFR)
 
 ## ARGO Publications
 |Year|Title|
