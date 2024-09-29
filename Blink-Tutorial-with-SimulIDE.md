@@ -1,3 +1,6 @@
+|[Examples](Examples)|[Tools](Tools)|[Wiki](Home)|
+|--------------------|----------------------------|------------|
+
 First, you need install the SimulIDE on your computer.
 Follow the steps below:
 

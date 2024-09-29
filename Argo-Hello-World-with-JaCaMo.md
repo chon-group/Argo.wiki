@@ -1,3 +1,6 @@
+|[Examples](Examples)|[Tools](Tools)|[Wiki](Home)|
+|--------------------|----------------------------|------------|
+
 In this tutorial you will learn how to import the Argo BDI-agent Architecture in a JaCaMo project and execute a Blink Project (_hello world_). 
 
 ### Dependencies:

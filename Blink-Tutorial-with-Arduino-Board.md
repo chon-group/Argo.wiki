@@ -1,7 +1,21 @@
+|[Examples](Examples)|[Tools](Tools)|[Wiki](Home)|
+|--------------------|----------------------------|------------|
+
 First, you need to deploy the Javino Blink example on your Arduino Board. Follow the steps below:
 
-+ Download the latest [Javino Library](https://github.com/chon-group/javino2arduino/archive/refs/tags/javino-latest.zip).
-+ Import the library into your Arduino IDE.
-+ Create a new project with the Javino Blink example.
-![arduino](https://github.com/chon-group/argo-jcm/assets/32855001/d5be0497-de49-46ab-8da5-f86c9db4a1da)
-+ Deploy the code on your Arduino Board.
+1. Download the latest [Javino Library](https://github.com/chon-group/javino2arduino/releases/latest/download/JavinoLibrary.zip).
+
+2. Import the library into your Arduino IDE.
+
+    | | |
+    |-|-|
+    |![](.imgs/importingJavino2Arduino.png)|![](.imgs/importingJavino2Arduino-2.png)|
+
+3. Create a new project with the Javino Blink example.
+![](.imgs/importingJavino2Arduino-3.png)
+
+4. Deploy the code on your Arduino Board.
+    | | |
+    |-|-|
+    |![](.imgs/javino/board.png)|![](.imgs/javino/port.png)|
+    |![](.imgs/javino/verifying.png)|![](.imgs/javino/deploying.png)|
