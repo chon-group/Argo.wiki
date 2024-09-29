@@ -8,7 +8,7 @@ Follow the steps below:
     ```sh
     echo "deb [trusted=yes] http://packages.chon.group/ chonos main" | sudo tee /etc/apt/sources.list.d/chonos.list
     sudo apt update
-    sudo apt install chonos-simulide
+    sudo apt install linux-headers-`uname -r` chonos-simulide chonos-serial-port-emulator
     ```
 2. After this: (1) execute the SimulIDE; (2) click on _open a circuit_; (3) open the circuit file at _/opt/group.chon/simulide/examples/Chon/Blink_
 
