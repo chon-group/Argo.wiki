@@ -16,7 +16,7 @@
 - [ARGO for JaCaMo](Argo-Hello-World-with-JaCaMo)
 
 ## ARGO projects' examples
-- [Arduino LCD Keypad Shield](Arduino-LCD-Keypad-Project.md)
+- [Arduino LCD Keypad Shield](Arduino-LCD-Keypad-Project)
 - [Using ARGO playlist on Youtube](https://www.youtube.com/playlist?list=PLttVZGuPECkCaSNYz5grkVsAjFbyerzFR)
 
 
