@@ -15,11 +15,12 @@
 !start.
 
 /***************************** Plans ***************************/
-+!start <- 
-	?serialPort(Port); 
-	.argo.port(Port);
++!start: serialPort(P) <- 
+	.argo.port(P);
 	.argo.limit(1000); 
 	.argo.percepts(open).
+
+-!start: not serialPort(P) <- .print("Without a serialPort belief!").
 
 +!execAction(A) <- 
 	.random(R); .wait(2000*R); 
