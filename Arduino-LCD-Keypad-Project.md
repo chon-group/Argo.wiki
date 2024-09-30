@@ -1,4 +1,4 @@
-|[Home](Home)|[Prototypes](Examples)|[Tools](Tools)|
+|[Home](Home)|[Examples](Examples)|[Tools](Tools)|
 |--------------| ----------------|---------------------|
 
 |![](examples/arduinoLCDKeypadShield/images/physicalArduinoLCDKeypadShield.png)|![](examples/arduinoLCDKeypadShield/images/arduinoLCDKeypadShield.png)|

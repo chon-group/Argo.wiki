@@ -11,12 +11,12 @@
 .argo.percepts(___open___\|___close___)|decides whether or not to perceive the exogenous environment (physical world).
 .argo.act(___A___)| sends to the hardware an action, represented by literal ___A___, to be executed by a microcontroller;|
 
-## ARGO Examples
-- [Blink Project with Jason](Argo-Hello-World-with-Jason)
-- [Blink Project with JaCaMo](Argo-Hello-World-with-JaCaMo)
+## How to import the ARGO Agent Arch?
+- [ARGO for Jason](Argo-Hello-World-with-Jason)
+- [ARGO for JaCaMo](Argo-Hello-World-with-JaCaMo)
 
-## ARGO Projects
-- [LCDKeyPad](examples/arduinoLCDKeypadShield/README.md)
+## ARGO projects' examples
+- [Arduino LCD Keypad Shield](Arduino-LCD-Keypad-Project.md)
 - [Using ARGO playlist on Youtube](https://www.youtube.com/playlist?list=PLttVZGuPECkCaSNYz5grkVsAjFbyerzFR)
 
 
