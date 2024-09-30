@@ -6,10 +6,41 @@
 
 ## Reasoning layer
 
-* [Projet for ChonIDE](examples/arduinoLCDKeypadShield/reasoning/chonIDE/lcdKeypadProject.chon)
+```prolog
+//serialPort(ttyUSB0).		/* when using a arduino board */
+//serialPort(ttyEmulatedPort0).	/* when using the simulIDE */
 
-<a href="https://raw.githubusercontent.com/wiki/chon-group/Argo/examples/arduinoLCDKeypadShield/reasoning/chonIDE/lcdKeypadProject.chon" download> clique aqui para download</a>
+/* Initial goals */
+!start.
 
+/* Plans */
++!start: serialPort(Port) <- 
+	.argo.port(Port); 
+	.argo.limit(1000); 
+	.argo.percepts(open).
+
++device(D): D = arduinoWithLCDKeypadShield <- 
+	.argo.percepts(close); 
+	.random(R); .wait(5000*R);
+	.argo.act(greenAlert);
+	.wait(5000*R);
+	.my_name(N); 
+	.concat(N," is online!",LCDMessage);
+	.print(LCDMessage); 
+	!infoLCD(LCDMessage); 
+	.wait(3000*R); 
+	.argo.percepts(open). 
+
++rainLast24hrs(RainStatus) <- .print("New perception-> rainLevel: ",RainStatus," mm"). 
++humidity(H) <- .print("New perception-> humidity: ",H," %"). 
++temperature(T) <- .print("New perception-> temperature: ",T," Celsius").
+
++!infoLCD(Message) <- .argo.act(Message).
++!yellowAlert <- .argo.act(yellowAlert).
++!greenAlert <- .argo.act(greenAlert).
++!redAlert <- .argo.act(redAlert).
+
+```
 
 * [Projet for JaCaMo](examples/arduinoLCDKeypadShield/reasoning/jacamoLCDKeypad.zip)
 * [Project for JasonEmbedded](examples/arduinoLCDKeypadShield/reasoning/jasonEmbeddedLCDKeypad.zip)
