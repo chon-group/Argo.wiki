@@ -7,39 +7,41 @@
 ## Reasoning layer
 
 ```prolog
-//serialPort(ttyUSB0).		/* when using a arduino board */
+//serialPort(ttyACM0).		/* when using a original arduino board */
+//serialPort(ttyUSB0).		/* when using a generic arduino board **/
 //serialPort(ttyEmulatedPort0).	/* when using the simulIDE */
 
-/* Initial goals */
+/************************ Initial goals ************************/
 !start.
 
-/* Plans */
-+!start: serialPort(Port) <- 
-	.argo.port(Port); 
+/***************************** Plans ***************************/
++!start <- 
+	?serialPort(Port); 
+	.argo.port(Port);
 	.argo.limit(1000); 
 	.argo.percepts(open).
 
-+device(D): D = arduinoWithLCDKeypadShield <- 
-	.argo.percepts(close); 
-	.random(R); .wait(5000*R);
-	.argo.act(greenAlert);
-	.wait(5000*R);
-	.my_name(N); 
-	.concat(N," is online!",LCDMessage);
-	.print(LCDMessage); 
-	!infoLCD(LCDMessage); 
-	.wait(3000*R); 
-	.argo.percepts(open). 
++!execAction(A) <- 
+	.random(R); .wait(2000*R); 
+	.argo.act(A).
 
-+rainLast24hrs(RainStatus) <- .print("New perception-> rainLevel: ",RainStatus," mm"). 
++!infoLCD(Message) <- 
+	.random(R); .wait(2000*R); 
+	.argo.act(Message).
+
+/***************** Perceptions plans *******************/
++rainLast24hrs(R) <- .print("New perception-> rainLevel: ",R," mm"). 
+
 +humidity(H) <- .print("New perception-> humidity: ",H," %"). 
+
 +temperature(T) <- .print("New perception-> temperature: ",T," Celsius").
 
-+!infoLCD(Message) <- .argo.act(Message).
-+!yellowAlert <- .argo.act(yellowAlert).
-+!greenAlert <- .argo.act(greenAlert).
-+!redAlert <- .argo.act(redAlert).
++port(P,S) <- .print("New perception-> Serial port ",P," is ",S).
 
++device(D): D = arduinoWithLCDKeypadShield <- 
+	.print("Device connected: ",D); 
+	!infoLCD("ARGO online!");
+	!execAction(greenAlert).
 ```
 
 * [Projet for JaCaMo](examples/arduinoLCDKeypadShield/reasoning/jacamoLCDKeypad.zip)
