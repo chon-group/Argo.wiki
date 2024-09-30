@@ -1,18 +1,18 @@
 |[Home](Home)|[Prototypes](Examples)|[Tools](Tools)|
 |--------------| ----------------|---------------------|
 
-![](examples/arduinoLCDKeypadShield/files/images/physicalArduinoLCDKeypadShield.png)
-
+|![](examples/arduinoLCDKeypadShield/images/physicalArduinoLCDKeypadShield.png)|![](examples/arduinoLCDKeypadShield/images/arduinoLCDKeypadShield.png)|
+|:-:|:-:|
 
 ## Reasoning layer
 
-* [Projet for ChonIDE](examples/arduinoLCDKeypadShield/files/reasoning/chonIDE/lcdKeypadProject.chon)
-* [Projet for JaCaMo](examples/arduinoLCDKeypadShield/files/reasoning/jacamoLCDKeypad.zip)
-* [Project for JasonEmbedded](examples/arduinoLCDKeypadShield/files/reasoning/jasonEmbeddedLCDKeypad.zip)
+* [Projet for ChonIDE](examples/arduinoLCDKeypadShield/reasoning/chonIDE/lcdKeypadProject.chon)
+* [Projet for JaCaMo](examples/arduinoLCDKeypadShield/reasoning/jacamoLCDKeypad.zip)
+* [Project for JasonEmbedded](examples/arduinoLCDKeypadShield/reasoning/jasonEmbeddedLCDKeypad.zip)
 
 |Screenshot|Demonstration|
 |:--------:|:-----------------:|
-|![](examples/arduinoLCDKeypadShield/files/images/multiAgentSystem.png)|[![](examples/arduinoLCDKeypadShield/files/images/video.jpg)](https://youtu.be/8DdqD5mKgS0)|
+|![](examples/arduinoLCDKeypadShield/images/multiAgentSystem.png)|[![](examples/arduinoLCDKeypadShield/images/video.jpg)](https://youtu.be/8DdqD5mKgS0)|
 
 
 ## Interfacing layer
@@ -38,7 +38,7 @@ temperature(T)[source(percept)].                        // T is a Integer
 ```
 ## Firmware layer
 
-```arduino
+```cpp
 #include <Javino.h>         //https://github.com/chon-group/javino2arduino
 #include <LiquidCrystal.h>  //https://www.arduino.cc/reference/en/libraries/liquidcrystal/
 
@@ -221,5 +221,5 @@ void led(String op){
 
 
 ## Hardware Layer
-- [Simulation Project](examples/arduinoLCDKeypadShield/files/hardware/arduinoLCDKeypadShieldSimulation.zip) using [SimulIDE](Tools.md).
+- [Simulation Project](examples/arduinoLCDKeypadShield/hardware/arduinoLCDKeypadShieldSimulation.zip) using [SimulIDE](Tools.md).
 
