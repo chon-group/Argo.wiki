@@ -9,10 +9,10 @@ First, you need to deploy the Javino Blink example on your Arduino Board. Follow
 
     | | |
     |-|-|
-    |![](.imgs/importingJavino2Arduino.png)|![](.imgs/importingJavino2Arduino-2.png)|
+    |![](.imgs/javino/importingJavino2Arduino.png)|![](.imgs/javino/importingJavino2Arduino-2.png)|
 
 3. Create a new project with the Javino Blink example.
-![](.imgs/importingJavino2Arduino-3.png)
+![](.imgs/javino/importingJavino2Arduino-3.png)
 
 4. Deploy the code on your Arduino Board.
     | | |
