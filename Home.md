@@ -14,6 +14,7 @@
 ## How to import the ARGO Agent Arch?
 - [ARGO for Jason](Argo-Hello-World-with-Jason)
 - [ARGO for JaCaMo](Argo-Hello-World-with-JaCaMo)
+- [ARGO for chonIDE](Argo-Hello-World-with-chonIDE)
 
 ## ARGO projects' examples
 - [Arduino LCD Keypad Shield](Arduino-LCD-Keypad-Project)
