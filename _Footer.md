@@ -18,7 +18,7 @@ Pantoja, C.E., Stabile, M.F., Lazarin, N.M., Sichman, J.S. (2016). ARGO: An Exte
 	publisher="Springer International Publishing",
 	address="Cham",
 	pages="136--155",
-	isbn="978-3-319-50983-9"
+	isbn="978-3-319-50983-9",
         doi="10.1007/978-3-319-50983-9_8"
 }
 ```	
